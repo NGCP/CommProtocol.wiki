@@ -6,7 +6,6 @@ Baudrate 57600
 
 RTS and CTS
 
-D6 CTS flow control [1]
+D6 and D7 : CTS flow control [1] and Rts flow control [1]
 
-D7 Rts flow control [1]
 
