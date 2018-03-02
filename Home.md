@@ -4,4 +4,4 @@ Welcome to the CommProtocol wiki!
 
 [XBee Hardware Configuration](https://github.com/NGCP/CommProtocol/wiki/XBee-Hardware-Configuration)
 
-[Packet Schemas](https://github.com/NGCP/CommProtocol/wiki/Request-&-Reply-Packets)
+[Packet Schemas](https://github.com/NGCP/CommProtocol/wiki/Packet-Schema)
