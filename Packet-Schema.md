@@ -1,0 +1,1 @@
+[Request & Reply Schema](https://github.com/NGCP/CommProtocol/wiki/Request-&-Reply-Packets)
