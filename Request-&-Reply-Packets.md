@@ -10,6 +10,7 @@ The replay packet will be send from the receiver back to requester to confirm or
 | Receiver Comm ID      | uint_8 |   Indicates receiver's Comm ID|
 | Data to be requested | uint_8      |    Indicates what kind of data, User defined, 0x00 denote all available data |
 | Control Flag | uint_8 | Indicate request to start transmit, Or stop transmission of said data. |
+| Duration | uint_16 | Indicate data request duration, in seconds. 0x00 indicate infinite duration|
 
 **Reply packet schema**
 
@@ -19,3 +20,4 @@ The replay packet will be send from the receiver back to requester to confirm or
 | Receiver Comm ID      | uint_8 |   Indicates receiver's Comm ID|
 | Data to be requested | uint_8      |    Indicates what kind of data, User defined, 0x00 denote all available data |
 | Control Flag | uint_8 | Control flag indicates acceptance or denial of said request. |
+| Duration | uint_16 | Indicate data request duration, in seconds. 0x00 indicate infinite duration. Replier can override requester's duration request|
